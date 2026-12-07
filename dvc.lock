@@ -1,0 +1,74 @@
+schema: '2.0'
+stages:
+  prepare:
+    cmd: python src/prepare.py
+    deps:
+    - path: case_study1.xlsx
+      hash: md5
+      md5: b2c1224198c4d99a74caac7fb3419d33
+      size: 5382961
+    - path: case_study2.xlsx
+      hash: md5
+      md5: b13d458f3d7949afb7b9f31b65c33b11
+      size: 13384972
+    - path: src/prepare.py
+      hash: md5
+      md5: 4c275a022885b60ea74269135819e207
+      size: 1871
+    outs:
+    - path: data/processed/merged.csv
+      hash: md5
+      md5: 8e23b718d4b505257651004706c67158
+      size: 9798366
+  train:
+    cmd: python src/train.py
+    deps:
+    - path: data/processed/merged.csv
+      hash: md5
+      md5: 8e23b718d4b505257651004706c67158
+      size: 9798366
+    - path: src/train.py
+      hash: md5
+      md5: 6f825ca6e5cb7f3457769d7b2d0eb5c5
+      size: 13310
+    outs:
+    - path: feature_columns.pkl
+      hash: md5
+      md5: 96ca1365c8185a7e2c572d2508cf65fc
+      size: 1102
+    - path: label_encoder.pkl
+      hash: md5
+      md5: c1a9e86c53781eb4d1d3bed5d0b57ee5
+      size: 263
+    - path: model.pkl
+      hash: md5
+      md5: 9340426d632117d50fc0e235d30f6365
+      size: 2668766
+    - path: reports/anova_results.csv
+      hash: md5
+      md5: be901c2748a96abb1293f894238ed9c7
+      size: 2496
+    - path: reports/chi_square_results.csv
+      hash: md5
+      md5: 7a19343905708e49be688ca6440985c8
+      size: 186
+    - path: reports/classification_report.json
+      hash: md5
+      md5: c7526ca4f949605e4070a99b40ccda88
+      size: 1069
+    - path: reports/confusion_matrix.csv
+      hash: md5
+      md5: 6b47fe88aa21ee2186e23be0fa2159bb
+      size: 86
+    - path: reports/feature_importance.csv
+      hash: md5
+      md5: 09d669fab91896b97557df849b9ffeaf
+      size: 1795
+    - path: reports/metrics.json
+      hash: md5
+      md5: f0f0ddaf03a9ed6b00e32e233f7283ad
+      size: 387
+    - path: reports/model_comparison.csv
+      hash: md5
+      md5: 2e2ea434c90070da7a26cfddff2cdebd
+      size: 177

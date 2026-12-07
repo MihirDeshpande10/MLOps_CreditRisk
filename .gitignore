@@ -1,2 +1,5 @@
 /case_study1.xlsx
 /case_study2.xlsx
+/model.pkl
+/label_encoder.pkl
+/feature_columns.pkl

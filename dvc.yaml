@@ -1,0 +1,30 @@
+
+stages:
+
+  prepare:
+    cmd: python src/prepare.py
+    deps:
+      - src/prepare.py
+      - case_study1.xlsx
+      - case_study2.xlsx
+    outs:
+      - data/processed/merged.csv
+
+  train:
+    cmd: python src/train.py
+    deps:
+      - src/train.py
+      - data/processed/merged.csv
+    outs:
+      - model.pkl
+      - label_encoder.pkl
+      - feature_columns.pkl
+      - reports/chi_square_results.csv
+      - reports/anova_results.csv
+      - reports/model_comparison.csv
+      - reports/classification_report.json
+      - reports/confusion_matrix.csv
+      - reports/feature_importance.csv
+    metrics:
+      - reports/metrics.json
+

@@ -29,8 +29,8 @@ stages:
       size: 9798366
     - path: src/train.py
       hash: md5
-      md5: 6f825ca6e5cb7f3457769d7b2d0eb5c5
-      size: 13310
+      md5: 5770619b062395f8b8f1e3298a02fafe
+      size: 18414
     outs:
     - path: feature_columns.pkl
       hash: md5

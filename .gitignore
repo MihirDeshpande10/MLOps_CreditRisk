@@ -3,3 +3,23 @@
 /model.pkl
 /label_encoder.pkl
 /feature_columns.pkl
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# MLflow files
+mlflow.db
+mlruns/
+
+# Local application files
+preprocessing.pkl
+customer_records.pkl
+
+# Screenshots
+Screenshot*.png
+
+# Generated pipeline outputs
+/data/
+/reports/

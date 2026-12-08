@@ -1,0 +1,11 @@
+﻿.venv/
+.git/
+.dvc/
+__pycache__/
+*.pyc
+*.ipynb
+mlruns/
+mlflow.db
+data/
+reports/
+Screenshot*.png

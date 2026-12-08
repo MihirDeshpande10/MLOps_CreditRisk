@@ -1,0 +1,7 @@
+﻿services:
+  creditriskml:
+    build: .
+    container_name: creditriskml-app
+    ports:
+      - "5001:5000"
+    restart: unless-stopped

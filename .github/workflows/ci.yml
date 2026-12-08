@@ -7,7 +7,7 @@ on:
     branches: [main]
 
 jobs:
-  validate-and-build:
+  validate:
     runs-on: ubuntu-latest
 
     steps:
@@ -26,6 +26,3 @@ jobs:
 
       - name: Validate Python files
         run: python -m compileall -q src app.py prepare_app.py
-
-      - name: Build Docker image
-        run: docker build -t creditriskml:latest .

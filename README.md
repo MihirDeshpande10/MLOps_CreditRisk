@@ -81,6 +81,22 @@ The application displays:
 - Prediction confidence
 - Relevant customer attributes
 
+
+## 📸 Application Screenshots
+
+The following screenshots demonstrate the original machine learning application's customer classification and prediction outputs, which formed the foundation for the MLOps implementation.
+
+### Model Prediction Outputs
+<img width="784" height="802" alt="image" src="https://github.com/user-attachments/assets/c677856e-bc20-4a2f-88fb-bb4fce00c368" />
+
+<img width="811" height="783" alt="image" src="https://github.com/user-attachments/assets/c190d704-e0b3-4a2a-ad79-3ba746ae0dc6" />
+
+<img width="762" height="757" alt="image" src="https://github.com/user-attachments/assets/3cea5092-2b16-423e-a29b-7ef202337945" />
+
+<img width="742" height="792" alt="image" src="https://github.com/user-attachments/assets/4c6ba9c5-ff5e-4604-9113-fae171028727" />
+
+
+
 ## Run Locally
 
 Clone the repository:

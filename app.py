@@ -1,10 +1,13 @@
-import pickle
+﻿import pickle
 import numpy as np
 import pandas as pd
 
 from flask import Flask, render_template, request
 
 app = Flask(__name__)
+
+from prometheus_flask_exporter import PrometheusMetrics
+metrics = PrometheusMetrics(app)
 
 # Load trained model and supporting files
 with open("model.pkl", "rb") as file:
